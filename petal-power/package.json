@@ -1,0 +1,14 @@
+{
+  "config": {
+    "standalone": true
+  },
+  "jibo": {
+    "display-name": "petal-power",
+    "main": "index.html",
+    "prompt": "Petal Power",
+    "type": "asset-pack"
+  },
+  "main": "index.js",
+  "name": "@be/petal-power",
+  "version": "1.2.25"
+}
