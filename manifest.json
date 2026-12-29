@@ -1,0 +1,16 @@
+{
+  "buttonColor": "#6A1B9A #C9A227",
+  "name": "Petal Power",
+  "permissions": [
+    "microphone"
+  ],
+  "phrases": [
+    "petal power",
+    "play petal power",
+    "the flower trivia game"
+  ],
+  "supported": "3.2.0",
+  "themes": false,
+  "type": "skill",
+  "version": "1.2.25"
+}
